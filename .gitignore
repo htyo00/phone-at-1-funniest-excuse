@@ -1,0 +1,39 @@
+# Build / run output
+out/
+out2/
+output/
+dist/
+build/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+wallet.json
+credentials
+
+# Transcripts / bundles (submitted separately, never committed)
+transcripts/
+transcripts.tar.gz
+*.tar.gz
+kit/
+kit.zip
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
